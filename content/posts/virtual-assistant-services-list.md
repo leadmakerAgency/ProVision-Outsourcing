@@ -1,7 +1,7 @@
 ---
 title: "Virtual Assistant Services List: 60+ Tasks to Delegate"
 slug: "virtual-assistant-services-list"
-date: "2026-12-25T08:54:13+00:00"
+date: "2026-12-25T08:54:49+00:00"
 draft: false
 excerpt: "Virtual assistant services list: 60+ tasks across admin, support, sales, marketing, bookkeeping, e-commerce and research, plus what to delegate first."
 featured_image: "/media/virtual-assistant-services-list.jpg"
@@ -146,7 +146,7 @@ Not sure whether you need one assistant or a small team? Compare the options in 
 
 ### What services can a virtual assistant offer?
 
-Most VAs cover admin, inbox and calendar management, customer support, sales support, marketing tasks, bookkeeping help, e-commerce operations, data entry and research. Specialist VAs also handle industry tasks such as real estate, insurance or medical admin.
+Most VAs cover admin, inbox and calendar management, customer support, [sales support](https://www.provizionoutsourcing.com/blog/virtual-sales-assistant-services), marketing tasks, bookkeeping help, e-commerce operations, data entry and research. Specialist VAs also handle industry tasks such as real estate, insurance or medical admin.
 
 ### What are the top three tasks to give a virtual assistant?
 
