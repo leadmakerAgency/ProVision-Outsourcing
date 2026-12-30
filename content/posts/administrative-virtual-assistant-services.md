@@ -1,7 +1,7 @@
 ---
 title: "Administrative Virtual Assistant Services: Tasks, Costs and How to Choose"
 slug: "administrative-virtual-assistant-services"
-date: "2026-12-28T19:48:01+00:00"
+date: "2026-12-28T19:48:38+00:00"
 draft: false
 excerpt: "Administrative virtual assistant services explained: what they include, what drives the cost, which access to give first and how to choose a provider."
 featured_image: "/media/administrative-virtual-assistant-services.jpg"
@@ -149,7 +149,7 @@ English is widely used in business and education there, many people already have
 
 ### What is the difference between a virtual assistant and an administrative assistant?
 
-An administrative assistant does office admin, usually on site as an employee. A virtual assistant works remotely and may do admin, marketing, sales support or other work. An administrative virtual assistant is both: office admin, done remotely.
+An administrative assistant does office admin, usually on site as an employee. A virtual assistant works remotely and may do admin, marketing, [sales support](https://www.provizionoutsourcing.com/blog/virtual-sales-assistant-services) or other work. An administrative virtual assistant is both: office admin, done remotely.
 
 ### Can a virtual admin assistant answer my phone?
 
